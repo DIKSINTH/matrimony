@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+.input {
+  @apply border rounded-xl px-4 py-3 w-full focus:ring-2 focus:ring-indigo-500 outline-none;
+}
+.btn-green {
+  @apply bg-green-600 text-white px-5 py-2 rounded-lg;
+}
+.btn-red {
+  @apply bg-red-500 text-white px-4 rounded-lg;
+}
